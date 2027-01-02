@@ -1,0 +1,38 @@
+{
+  "tarih": "2027-01-02",
+  "gunAdi": "Cumartesi",
+  "haftaSonu": true,
+  "tatil": "yok",
+  "tatiller": [],
+  "isGunu": false,
+  "kamu": {
+    "tatil": "yok",
+    "isGunu": false,
+    "tatiller": []
+  },
+  "sonrakiTatil": {
+    "tarih": "2027-03-08",
+    "kod": "ramazan-bayrami-arife",
+    "ad": "Ramazan Bayramı Arifesi",
+    "adEn": "Eid al-Fitr Eve",
+    "tur": "resmi",
+    "kategori": "dini",
+    "yarimGun": "ogleden-sonra",
+    "tahmini": false,
+    "gunAdi": "Pazartesi",
+    "kalanGun": 65
+  },
+  "sonrakiTamGunTatil": {
+    "tarih": "2027-03-09",
+    "kod": "ramazan-bayrami-1",
+    "ad": "Ramazan Bayramı 1. Gün",
+    "adEn": "Eid al-Fitr (Day 1)",
+    "tur": "resmi",
+    "kategori": "dini",
+    "yarimGun": false,
+    "tahmini": false,
+    "gunAdi": "Salı",
+    "kalanGun": 66
+  },
+  "guncelleme": "2027-01-02"
+}
